@@ -1,0 +1,31 @@
+﻿@Model CerealModel
+@using W3_REST_API
+@using System.Reflection
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div>
+    <table>
+        @foreach (CerealItem cerealItem in Model) {
+            <tr>
+                @foreach (System.Reflection.PropertyInto property in typeof(CerealItem).GetProperties()) {
+                    <th>
+                        @property.Name
+                    </th>
+                }
+            </tr>
+        }
+
+        @foreach (CerealItem cerealItem in Model) {
+            <tr>
+                @foreach (System.Reflection.PropertyInto property in typeof(CerealItem).GetProperties()) {
+                    <td>
+                        @property.GetValue(cerealItem, null).ToString()
+                    </td>
+                }
+            </tr>
+        }
+    </table>
+</div>

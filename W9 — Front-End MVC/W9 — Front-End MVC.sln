@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "W9 — Front-End MVC", "W9 — Front-End MVC.csproj", "{0E8FB7EC-0DE3-486D-A748-A434CA250220}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "W3 — REST API", "..\W3 — REST API\W3 — REST API.csproj", "{82A9DBDF-8220-45EC-F974-FF4A51877462}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E8FB7EC-0DE3-486D-A748-A434CA250220}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E8FB7EC-0DE3-486D-A748-A434CA250220}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E8FB7EC-0DE3-486D-A748-A434CA250220}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E8FB7EC-0DE3-486D-A748-A434CA250220}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82A9DBDF-8220-45EC-F974-FF4A51877462}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82A9DBDF-8220-45EC-F974-FF4A51877462}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82A9DBDF-8220-45EC-F974-FF4A51877462}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82A9DBDF-8220-45EC-F974-FF4A51877462}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFE6D3FB-FBEA-457A-B99B-FB7D603ACFD0}
+	EndGlobalSection
+EndGlobal
